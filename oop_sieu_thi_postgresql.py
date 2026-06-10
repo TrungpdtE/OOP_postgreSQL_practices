@@ -183,4 +183,19 @@ SupermarketDB
     |
     +-- create_table()
     +-- add product()
+    +-- show_products()
+    +-- find_product()
+    +--update_pruduct()
+    +-- delete_product()
+    
+    |
+    v
+
+Menu
+    |
+    +-- 1 Add
+    +-- 2 Show
+    +-- 3 Find
+    +-- 4 Update
+    +-- 5 Delete
 '''
